@@ -10,13 +10,13 @@
 
 Sovelluksen testaaminen
 
-Lataa projektin tiedostot.
-Siirry projektin kansioon.
-Luo virtuaaliympäristö python3 -m venv venv
-Aktivoi virtuaaliympäristö source venv/bin/activate
-Asenna flask
-Luo tietokanta
-Käynnistä sovellus flaskilla ja avaa selaimessa.
+* Lataa projektin tiedostot.
+* Siirry projektin kansioon.
+* Luo virtuaaliympäristö python3 
+* Aktivoi virtuaaliympäristö 
+* Asenna flask
+* Luo tietokanta
+* Käynnistä sovellus flaskilla ja avaa selaimessa.
 
 Sovelluksen nykytilanne
 
