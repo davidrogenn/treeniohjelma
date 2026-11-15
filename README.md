@@ -8,6 +8,20 @@
 * Treenitiedoille on valittavissa useampia luokitteluja (esim. yläkropan liikkeet, alakropan liikkeet, vapaa-paino, laitepainot).
 * Käyttäjä pystyy lisämään kommentteja omiin ja muiden käyttäjien lisäämiin treeneihin, joiden avulla keskustelu treeneistä ja palautteen anto onnistuu.
 
+Sovelluksen testaaminen
+
+Lataa projektin tiedostot.
+Siirry projektin kansioon.
+Luo virtuaaliympäristö python3 -m venv venv
+Aktivoi virtuaaliympäristö source venv/bin/activate
+Asenna flask
+Luo tietokanta
+Käynnistä sovellus flaskilla ja avaa selaimessa.
+
+Sovelluksen nykytilanne
+
+Sovellus erittäin kesken, kaikkia toimintoja saati välipalautus2 tavoitteita ei ole olemasa. 
+
 
 
 
